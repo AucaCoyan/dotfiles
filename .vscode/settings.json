@@ -62,7 +62,7 @@
     "[search-result]": {
         "editor.lineNumbers": "on",
     },
-    "terminal.integrated.defaultProfile.windows": "nushell",
+    "terminal.integrated.defaultProfile.windows": "PowerShell",
     "terminal.integrated.defaultProfile.osx": "zsh",
     "terminal.integrated.defaultProfile.linux": "bash",
     "terminal.integrated.localEchoStyle": "dim",
@@ -453,14 +453,7 @@
     "workbench.preferredLightColorTheme": "Gruvbox Light Soft",
     "workbench.preferredDarkColorTheme": "Gruvbox Dark Soft",
     "workbench.iconTheme": "gruvbox-material-icon-theme",
-    "yaml.disableSchemaDetection": [
-        "**/.github/workflows/*.yml",
-        "**/.github/workflows/*.yaml",
-        "**/.gitea/workflows/*.yml",
-        "**/.gitea/workflows/*.yaml",
-        "**/.forgejo/workflows/*.yml",
-        "**/.forgejo/workflows/*.yaml"
-    ],
+    "yaml.disableSchemaDetection": [],
     // --------------------------- Advaced Changes ------------------------------
     // These changes comes with an extension, and they mess up with the CSS of
     // VS Code, handle with care!
