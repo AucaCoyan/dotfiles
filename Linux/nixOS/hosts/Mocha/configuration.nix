@@ -170,7 +170,7 @@
     ];
     packages = with pkgs; [
       kdePackages.kate
-      #  thunderbird
+      thunderbird
     ];
     shell = pkgs.zsh;
   };
